@@ -1,0 +1,16 @@
+{
+  "name": "archive",
+  "version": "1.0.0",
+  "title": "مكتبة archive للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (archive).",
+  "entry": "archive_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "archive"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-archive"
+}
